@@ -29303,6 +29303,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21135566247",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 9,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21157509645",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -55944,6 +55953,15 @@
           "distance": 1116.9,
           "elevation_gain": 0.0,
           "moving_time": 2401.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21157509645"
+          ],
+          "count": 1,
+          "distance": 79728.3,
+          "elevation_gain": 911.0,
+          "moving_time": 11914.0
         }
       },
       "Rowing": {
@@ -56769,7 +56787,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:09:25.420714+00:00",
+  "generated_at": "2026-11-28T22:00:02.943900+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",
