@@ -42339,5 +42339,18 @@
     "start_date_local": "2026-11-28T09:22:21Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 52853.9,
+    "elevation_gain": 570.0,
+    "id": "21171339662",
+    "moving_time": 9834.0,
+    "name": "Muddy..",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-11-29T09:40:38Z",
+    "type": "GravelRide",
+    "year": 2026
   }
 ]
