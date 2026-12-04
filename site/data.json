@@ -29321,6 +29321,15 @@
       "type": "GravelRide",
       "url": "https://www.strava.com/activities/21171339662",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 18,
+      "name": "Zwift - Race Simulation",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21220696839",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -55980,6 +55989,15 @@
           "distance": 79728.3,
           "elevation_gain": 911.0,
           "moving_time": 11914.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21220696839"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4447.0
         }
       },
       "Rowing": {
@@ -56805,7 +56823,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T16:59:25.781072+00:00",
+  "generated_at": "2026-12-04T22:17:18.894977+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",
