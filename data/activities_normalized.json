@@ -42365,5 +42365,18 @@
     "start_date_local": "2026-12-03T18:05:37Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 110862.0,
+    "elevation_gain": 1237.0,
+    "id": "21241787083",
+    "moving_time": 15630.0,
+    "name": "With so many cows outside it must be Hanucow",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-05T08:58:43Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
