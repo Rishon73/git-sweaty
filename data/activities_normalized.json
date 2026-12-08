@@ -42391,5 +42391,18 @@
     "start_date_local": "2026-12-06T09:16:58Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 8996.7,
+    "elevation_gain": 0.0,
+    "id": "21267681932",
+    "moving_time": 2868.0,
+    "name": "3x3000m/2:00r + 1000m cooldown row  (10km)",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-07T19:28:10Z",
+    "type": "Rowing",
+    "year": 2026
   }
 ]
