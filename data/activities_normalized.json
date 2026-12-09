@@ -42404,5 +42404,18 @@
     "start_date_local": "2026-12-07T19:28:10Z",
     "type": "Rowing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 38939.8,
+    "elevation_gain": 683.0,
+    "id": "21280111535",
+    "moving_time": 5629.0,
+    "name": "Afternoon Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-08T17:31:53Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
