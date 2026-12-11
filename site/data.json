@@ -29375,6 +29375,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21293283965",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 18,
+      "name": "Spin",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21303280391",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -56079,6 +56088,15 @@
           "distance": 20921.5,
           "elevation_gain": 0.0,
           "moving_time": 2700.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21303280391"
+          ],
+          "count": 1,
+          "distance": 27358.9,
+          "elevation_gain": 0.0,
+          "moving_time": 3000.0
         }
       },
       "Rowing": {
@@ -56913,7 +56931,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:26:32.979629+00:00",
+  "generated_at": "2026-12-11T07:25:34.417124+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",

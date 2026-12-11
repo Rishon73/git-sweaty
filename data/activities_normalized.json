@@ -42430,5 +42430,18 @@
     "start_date_local": "2026-12-09T18:00:00Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 27358.9,
+    "elevation_gain": 0.0,
+    "id": "21303280391",
+    "moving_time": 3000.0,
+    "name": "Spin",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-10T18:26:16Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
