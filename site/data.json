@@ -29393,6 +29393,33 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21323428380",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 10,
+      "name": "3x4000m/2:00r row (12km)",
+      "subtype": "Rowing",
+      "type": "Rowing",
+      "url": "https://www.strava.com/activities/21333852452",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 11,
+      "name": "Lunch Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21334810378",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 11,
+      "name": "Lunch Ride z2",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21334847322",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -56115,6 +56142,16 @@
           "distance": 74632.2,
           "elevation_gain": 819.0,
           "moving_time": 11472.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21334810378",
+            "21334847322"
+          ],
+          "count": 2,
+          "distance": 24140.2,
+          "elevation_gain": 0.0,
+          "moving_time": 6008.0
         }
       },
       "Rowing": {
@@ -56504,6 +56541,15 @@
           "distance": 8996.7,
           "elevation_gain": 0.0,
           "moving_time": 2868.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21333852452"
+          ],
+          "count": 1,
+          "distance": 11982.6,
+          "elevation_gain": 0.0,
+          "moving_time": 3792.0
         }
       },
       "Run": {
@@ -56949,7 +56995,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:47:57.573111+00:00",
+  "generated_at": "2026-12-14T05:24:18.535982+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",

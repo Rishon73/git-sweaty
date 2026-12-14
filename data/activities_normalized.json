@@ -42456,5 +42456,44 @@
     "start_date_local": "2026-12-12T09:47:37Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 11982.6,
+    "elevation_gain": 0.0,
+    "id": "21333852452",
+    "moving_time": 3792.0,
+    "name": "3x4000m/2:00r row (12km)",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-13T10:10:43Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21334810378",
+    "moving_time": 3008.0,
+    "name": "Lunch Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T11:55:17Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 24140.2,
+    "elevation_gain": 0.0,
+    "id": "21334847322",
+    "moving_time": 3000.0,
+    "name": "Lunch Ride z2",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T11:50:00Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
