@@ -29420,6 +29420,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21334847322",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 18,
+      "name": "Zwift - Going Up The Zones",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21360933217",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -56915,6 +56924,15 @@
           "distance": 6414.8,
           "elevation_gain": 4.0,
           "moving_time": 712.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21360933217"
+          ],
+          "count": 1,
+          "distance": 33255.8,
+          "elevation_gain": 104.0,
+          "moving_time": 3669.0
         }
       },
       "Walk": {
@@ -56995,7 +57013,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:47:40.045621+00:00",
+  "generated_at": "2026-12-16T07:15:29.227685+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",
