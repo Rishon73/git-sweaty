@@ -29429,6 +29429,24 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21360933217",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 17,
+      "name": "3x4000m/2:00r row (12km)",
+      "subtype": "Rowing",
+      "type": "Rowing",
+      "url": "https://www.strava.com/activities/21372080609",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 19,
+      "name": "Zwift - Zone 2 chill",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21372578173",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -56559,6 +56577,15 @@
           "distance": 11982.6,
           "elevation_gain": 0.0,
           "moving_time": 3792.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21372080609"
+          ],
+          "count": 1,
+          "distance": 11988.7,
+          "elevation_gain": 0.0,
+          "moving_time": 3713.0
         }
       },
       "Run": {
@@ -56933,6 +56960,15 @@
           "distance": 33255.8,
           "elevation_gain": 104.0,
           "moving_time": 3669.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21372578173"
+          ],
+          "count": 1,
+          "distance": 28871.8,
+          "elevation_gain": 12.0,
+          "moving_time": 3182.0
         }
       },
       "Walk": {
@@ -57013,7 +57049,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:28:49.088221+00:00",
+  "generated_at": "2026-12-17T19:29:53.849518+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",

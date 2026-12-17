@@ -42508,5 +42508,31 @@
     "start_date_local": "2026-12-15T18:46:00Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 11988.7,
+    "elevation_gain": 0.0,
+    "id": "21372080609",
+    "moving_time": 3713.0,
+    "name": "3x4000m/2:00r row (12km)",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-16T17:46:08Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 28871.8,
+    "elevation_gain": 12.0,
+    "id": "21372578173",
+    "moving_time": 3182.0,
+    "name": "Zwift - Zone 2 chill",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T19:06:09Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
