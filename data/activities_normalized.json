@@ -42534,5 +42534,18 @@
     "start_date_local": "2026-12-16T19:06:09Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 39275.7,
+    "elevation_gain": 555.0,
+    "id": "21383261763",
+    "moving_time": 5652.0,
+    "name": "After dark & cold",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-17T17:26:14Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
