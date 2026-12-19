@@ -29456,6 +29456,24 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21383261763",
       "year": 2026
+    },
+    {
+      "date": "2026-12-18",
+      "hour": 16,
+      "name": "2x20:00/2:00r row (8km)",
+      "subtype": "Rowing",
+      "type": "Rowing",
+      "url": "https://www.strava.com/activities/21392235459",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 9,
+      "name": "The Devlin regular",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21401285694",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -56197,6 +56215,15 @@
           "distance": 39275.7,
           "elevation_gain": 555.0,
           "moving_time": 5652.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21401285694"
+          ],
+          "count": 1,
+          "distance": 62531.1,
+          "elevation_gain": 1075.0,
+          "moving_time": 9576.0
         }
       },
       "Rowing": {
@@ -56604,6 +56631,15 @@
           "distance": 11988.7,
           "elevation_gain": 0.0,
           "moving_time": 3713.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21392235459"
+          ],
+          "count": 1,
+          "distance": 8084.1,
+          "elevation_gain": 0.0,
+          "moving_time": 2508.0
         }
       },
       "Run": {
@@ -57067,7 +57103,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:27:15.594878+00:00",
+  "generated_at": "2026-12-19T18:59:17.750632+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/48033",
   "repo": "Rishon73/git-sweaty",

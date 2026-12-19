@@ -42547,5 +42547,31 @@
     "start_date_local": "2026-12-17T17:26:14Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 8084.1,
+    "elevation_gain": 0.0,
+    "id": "21392235459",
+    "moving_time": 2508.0,
+    "name": "2x20:00/2:00r row (8km)",
+    "raw_activity_type": "Rowing",
+    "raw_type": "Rowing",
+    "start_date_local": "2026-12-18T16:13:01Z",
+    "type": "Rowing",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 62531.1,
+    "elevation_gain": 1075.0,
+    "id": "21401285694",
+    "moving_time": 9576.0,
+    "name": "The Devlin regular",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-19T09:29:11Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
