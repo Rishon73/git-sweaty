@@ -42599,5 +42599,18 @@
     "start_date_local": "2026-12-21T19:02:01Z",
     "type": "Rowing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 34951.0,
+    "elevation_gain": 523.0,
+    "id": "21438065953",
+    "moving_time": 4689.0,
+    "name": "Winter fountain option #1",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-22T17:34:36Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
